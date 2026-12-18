@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://chasehmathis.github.io/research.html</loc>
-    <lastmod>2026-11-19T22:31:21.729Z</lastmod>
+    <lastmod>2026-12-18T12:17:09.342Z</lastmod>
   </url>
   <url>
     <loc>https://chasehmathis.github.io/projects.html</loc>
@@ -107,5 +107,9 @@
   <url>
     <loc>https://chasehmathis.github.io/notes/moving-to-substack.html</loc>
     <lastmod>2026-09-04T22:41:59.817Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chasehmathis.github.io/ai-coc.html</loc>
+    <lastmod>2026-12-18T12:15:45.172Z</lastmod>
   </url>
 </urlset>
