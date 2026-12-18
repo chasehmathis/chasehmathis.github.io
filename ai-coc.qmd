@@ -12,8 +12,8 @@ Where I fall on this tradeoff is hard to quantify, but I don't view $$
 $$ With that being said here are some concrete things I do:
 
 1.  I code completely with an AI coding agent (unless I want to learn some algorithm well).
-2. Mathematical proofs and theorems will be largely AI-assisted. If proofs use uncited techniques, please notify me so I can assign proper credit.
+2. Mathematical proofs and theorems will be largely AI-assisted. If proofs use uncited techniques, please notify me so I can assign proper credit!
 
-Throughout the research process, I will produce AI generated figures, PDFs, latex docs, etc.. These will be marked with a .ai.png, .ai.pdf, .ai.tex extension to demonstrate that these are AI "slop" and serve as note checkpoints that are not necessary to thoroughly read. Any .pdf, .txt, or .tex you read will be thoughtfully written.
+Throughout the research process, I will produce AI generated figures, PDFs, latex docs, etc.. These will be marked with a .ai.png, .ai.pdf, .ai.tex extension to indicate that these are AI "slop", serving as note checkpoints and are not expected to be read. Any .pdf, .txt, or .tex you read will be thoughtfully written.
 
 This is largely about transparency. It is also likely I will have to update this quite often and thus it may be outdated.
