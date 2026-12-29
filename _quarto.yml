@@ -1,13 +1,14 @@
 project:
   type: website
   output-dir: docs
+  resources: CNAME
 
 website:
   favicon: images/CM.png
   page-navigation: false
   title: "Chase Mathis"
   description: "Personal Website for Chase Mathis: Statistics and Computer Science Major at Duke University"
-  site-url: "https://chasehmathis.github.io/"
+  site-url: "https://chasemathis.com/"
   navbar:
     background: "#656565"
     foreground: "#F3F6F4"
